@@ -1,10 +1,12 @@
 // /assets/products.js
 const DATA_URL = '../data/products.json';
 let allProducts = [];
+const resolveProductImage = (imgPath) => new URL(imgPath, window.location.href).href;
 
 // Create one card with data-* attributes we can read on the detail page
 function productCard(p){
   const subtitle = p.subtitle ?? '';
+  const imgSrc = resolveProductImage(p.img);
   const tagsLine = Array.isArray(p.tags)
     ? `<div class="text-white-50 small">${p.tags.map(t=>`#${t}`).join(' ')}</div>`
     : ``;
@@ -15,11 +17,11 @@ function productCard(p){
          data-id="${p.id}"
          data-title="${p.title}"
          data-price="${p.price}"
-         data-img="${p.img}"
+         data-img="${imgSrc}"
          data-subtitle="${subtitle}"
          data-alt="${p.alt || ''}"
          data-desc="${p.desc || ''}">
-      <img class="w-100 product-img" src="${p.img}" alt="${p.alt}">
+      <img class="w-100 product-img" src="${imgSrc}" alt="${p.alt}">
       <div class="p-3">
         <h6 class="card-title">${p.title}</h6>
         <div class="d-flex justify-content-between align-items-center mb-1">

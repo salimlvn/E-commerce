@@ -3,20 +3,24 @@ async function renderProducts() {
   if (!grid) return;
 
   try {
-    // Use a relative path for opened-as-file/local usage
-    const res = await fetch('../data/products.json', { cache: 'no-store' });
+    const dataUrl = new URL('data/products.json', window.location.href);
+    const productsPageUrl = new URL('pages/', window.location.href);
+    const resolveImage = (imgPath) => new URL(imgPath, productsPageUrl).href;
+
+    const res = await fetch(dataUrl, { cache: 'no-store' });
     const data = await res.json();
     // Only show where hidden is NOT true
     const cards = data.products
       .filter(p => !p.hidden)
       .map(p => {
+        const imgSrc = resolveImage(p.img);
         return `
           <div class="col">
             <div class="product-card h-100" data-id="${p.id}"
                 data-title="${p.title}" data-price="${p.price}"
-                data-img="${p.img}" data-subtitle="${p.subtitle || ''}"
+                data-img="${imgSrc}" data-subtitle="${p.subtitle || ''}"
                 data-alt="${p.alt || ''}" data-desc="${p.desc || ''}">
-              <img class="w-100 product-img" src="${p.img}" alt="${p.alt}">
+              <img class="w-100 product-img" src="${imgSrc}" alt="${p.alt}">
               <div class="p-3">
                 <h6 class="card-title">${p.title}</h6>
                 <div class="d-flex justify-content-between align-items-center">
@@ -47,7 +51,7 @@ async function renderProducts() {
       };
       sessionStorage.setItem('pd_item', JSON.stringify(payload));
       const qs = new URLSearchParams(payload).toString();
-      window.location.href = `details.html?${qs}`;
+      window.location.href = `pages/checkout/details.html?${qs}`;
     }, { once: true });
 
     grid.querySelectorAll('.product-card').forEach(c => c.style.cursor = 'pointer');
