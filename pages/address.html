@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shipping Address · Jordan</title>
+  <link rel="shortcut icon" href="../images/nike.png" type="image/x-icon" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="../css/style.css" rel="stylesheet" />
+  <link href="../css/address.css" rel="stylesheet" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg pt-3">
+    <div class="container shell">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="../index.html">
+        <img src="../images/jordanbanner.png" alt="Nike Jordan Logo" />
+      </a>
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="nav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="history.html">History</a></li>
+          <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="cart.html">Cart</a></li>
+          <li class="nav-item"><a class="nav-link" href="contactus.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header class="container shell mt-2">
+    <div class="page-hero p-4 rounded-4" style="background:var(--panel); box-shadow:0 20px 80px rgba(0,0,0,.5);">
+      <h1 class="mb-1">Shipping address</h1>
+      <p class="text-white-50 mb-0">Add or update your delivery details.</p>
+    </div>
+  </header>
+
+  <!-- Address form -->
+  <main class="container shell py-4">
+    <form id="addressForm" class="product-card p-3">
+      <h6 class="card-title mb-2">Shipping address</h6>
+      <div class="row g-2">
+        <div class="col-12">
+          <input id="addrLine1" class="form-control form-dark" placeholder="Street address" required />
+          <div class="invalid-feedback">Street address is required.</div>
+        </div>
+        <div class="col-12">
+          <input id="addrLine2" class="form-control form-dark" placeholder="Apartment, suite (optional)" />
+        </div>
+        <div class="col-12 col-md-6">
+          <input id="addrCity" class="form-control form-dark" placeholder="City" required />
+          <div class="invalid-feedback">City is required.</div>
+        </div>
+        <div class="col-6 col-md-3">
+          <input id="addrState" class="form-control form-dark" placeholder="State" required />
+          <div class="invalid-feedback">State is required.</div>
+        </div>
+        <div class="col-6 col-md-3">
+          <input id="addrZip" class="form-control form-dark"
+          placeholder="ZIP" required
+          pattern="\d{4,6}" inputmode="numeric" />
+          <div class="invalid-feedback">Enter a valid ZIP.</div>
+        </div>
+      </div>
+
+      <div class="d-flex flex-wrap gap-2 mt-3">
+        <button type="submit" class="btn btn-accent">Save address</button>
+        <button type="button" id="clearAddress" class="btn btn-outline-light">Clear</button>
+        <a href="cart.html" class="btn btn-outline-light">Return to cart</a>
+        <span id="addrMsg" class="text-white-50 small ms-sm-2 align-self-center"></span>
+      </div>
+    </form>
+
+    <!-- Preview card -->
+    <div id="preview" class="product-card p-3 mt-3 d-none">
+      <h6 class="card-title mb-2">Saved address</h6>
+      <p class="mb-0" id="previewText"></p>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="mt-5 border-top border-light-subtle site-footer">
+    <div class="container shell">
+      <div class="row py-3 gy-2 align-items-center">
+        <div class="col-12 col-md d-flex align-items-center footer-brand">
+          <img src="../images/jordanbanner.png" alt="Jordan logo" class="footer-logo" />
+          <span class="text-white-50">© 2025 Jordan Releases. All rights reserved.</span>
+        </div>
+        <div class="col-12 col-md-auto">
+          <ul class="nav justify-content-md-end gap-3">
+            <li class="nav-item"><a class="nav-link px-0 text-white-50" href="footer/privacy.html">Privacy</a></li>
+            <li class="nav-item"><a class="nav-link px-0 text-white-50" href="footer/terms.html">Terms</a></li>
+            <li class="nav-item"><a class="nav-link px-0 text-white-50" href="footer/support.html">Support</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/address.js"></script>
+</body>
+</html>

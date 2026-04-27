@@ -1,0 +1,165 @@
+{
+  "products": [
+    {
+      "id": "p1",
+      "title": "Air Jordan 11 Sky",
+      "subtitle": "Seasonal drop",
+      "price": 150,
+      "img": "../images/products/product1.png",
+      "alt": "Air Jordan 11 Sky White / Blue Icy Sole",
+      "desc": "A clean white silhouette with sky blue accents and an icy outsole – perfect for both court and street style.",
+      "hidden": false
+    },
+    {
+      "id": "p4",
+      "title": "Air Jordan 11 Ground",
+      "subtitle": "Story Edition",
+      "price": 199,
+      "img": "../images/products/product4.png",
+      "alt": "Air Jordan 11 Ground Grey Patent",
+      "desc": "Earthy grey tones with premium patent leather and a classic mid-cut profile, blending heritage and fresh comfort.",
+      "hidden": false
+    },
+    {
+      "id": "p3",
+      "title": "Air Jordan 11 Royals",
+      "subtitle": "Black/White",
+      "price": 250,
+      "img": "../images/products/product3.png",
+      "alt": "Air Jordan 11 Royals Black and White OG",
+      "desc": "The timeless black patent upper with crisp white midsole, a royal classic for collectors and new fans alike.",
+      "hidden": false
+    },
+    {
+      "id": "p10",
+      "title": "Air Jordan 11 Newtech",
+      "subtitle": "Icy sole",
+      "price": 300,
+      "img": "../images/products/product10.png",
+      "alt": "Air Jordan 11 Newtech Grey Mesh and Blue Sole",
+      "desc": "Modern mesh and tech overlays with a frosty blue outsole, combining innovative comfort and signature style.",
+      "hidden": false
+    },
+    {
+      "id": "p15",
+      "title": "Air Jordan 34 Fitted",
+      "subtitle": "Patent Leather",
+      "price": 240,
+      "img": "../images/products/product15.png",
+      "alt": "Air Jordan 34 Fitted White / Red",
+      "desc": "Lightweight, performance-driven with bright patent leather and responsive cushioning for high-fliers.",
+      "hidden": false
+    },
+    {
+      "id": "p5",
+      "title": "Air Jordan 11 Cherry",
+      "subtitle": "Red Toe",
+      "price": 300,
+      "img": "../images/products/product5.png",
+      "alt": "Air Jordan 11 Cherry White / Red Patent",
+      "desc": "Striking white and cherry red patent leather overlays—vivid and bold for standout rotation.",
+      "hidden": false
+    },
+    {
+      "id": "p2",
+      "title": "Air Jordan 11 Teammate",
+      "subtitle": "Legend Blue",
+      "price": 150,
+      "img": "../images/products/product2.png",
+      "alt": "Air Jordan 11 Teammate Legend Blue",
+      "desc": "Features the coveted 'Legend Blue' colorway with icy outsole, perfect for collectors and teammates.",
+      "hidden": false
+    },
+    {
+      "id": "p13",
+      "title": "Air Jordan Ferrari",
+      "subtitle": "Track Inspired",
+      "price": 500,
+      "img": "../images/products/product13.png",
+      "alt": "Air Jordan Ferrari Black and Red",
+      "desc": "A tribute to speed—sporty black with fierce red details, inspired by legendary Ferrari aesthetics.",
+      "hidden": false
+    },
+
+    {
+      "id": "p6",
+      "title": "Air Jordan 11 Bred",
+      "subtitle": "Bred",
+      "price": 299,
+      "img": "../images/products/product6.png",
+      "alt": "Air Jordan 11 Bred Black / Red OG",
+      "desc": "The iconic black and varsity red colorway worn by legends—bold, historic, and endlessly versatile.",
+      "hidden": true
+    },
+    {
+      "id": "p7",
+      "title": "Air Jordan 11 B&W",
+      "subtitle": "Monochrome",
+      "price": 150,
+      "img": "../images/products/product7.png",
+      "alt": "Air Jordan 11 Black and White Monochrome",
+      "desc": "Simple and sharp, this black and white monochrome edition is perfect for understated style.",
+      "hidden": true
+    },
+    {
+      "id": "p8",
+      "title": "Air Jordan Concords",
+      "subtitle": "White/Black",
+      "price": 200,
+      "img": "../images/products/product8.png",
+      "alt": "Air Jordan Concords OG White / Black",
+      "desc": "OG 'Concords' with white uppers and black patent overlays—one of the most beloved Js ever made.",
+      "hidden": true
+    },
+    {
+      "id": "p9",
+      "title": "Air Jordan 11 All-In-Black",
+      "subtitle": "Black Stealth",
+      "price": 200,
+      "img": "../images/products/product9.png",
+      "alt": "Air Jordan 11 All-In-Black Stealth",
+      "desc": "All-black stealth edition—slick, bold, and designed for minimalists who love all-black everything.",
+      "hidden": true
+    },
+    {
+      "id": "p11",
+      "title": "Jordan 1 OG GreenLeaf",
+      "subtitle": "Vintage Green",
+      "price": 350,
+      "img": "../images/products/product11.png",
+      "alt": "Jordan 1 OG GreenLeaf Vintage Green",
+      "desc": "Premium green suede and cream leather for a true vintage-inspired look on this classic silhouette.",
+      "hidden": true
+    },
+    {
+      "id": "p12",
+      "title": "Air Jordan 11 Newtch Version 2",
+      "subtitle": "Grey Mesh",
+      "price": 400,
+      "img": "../images/products/product12.png",
+      "alt": "Air Jordan 11 Newtch 2 Grey Mesh",
+      "desc": "Mesh upgrades and a cool grey finish remake this Jordan 11 into a modern favorite.",
+      "hidden": true
+    },
+    {
+      "id": "p14",
+      "title": "Air Jordan 6 Pinkish",
+      "subtitle": "Soft Pink Accents",
+      "price": 500,
+      "img": "../images/products/product14.png",
+      "alt": "Air Jordan 6 Pinkish White / Pink",
+      "desc": "Bright white base with soft pink accents, perfect for spring fits or standout summer style.",
+      "hidden": true
+    },
+    {
+      "id": "p16",
+      "title": "Jordan 1 Retro Low Casual",
+      "subtitle": "Pastel Style",
+      "price": 200,
+      "img": "../images/products/product16.png",
+      "alt": "Jordan 1 Retro Low Casual Pastel",
+      "desc": "All-day comfort in a retro low-top package—pastel blue and tan for effortless casual use.",
+      "hidden": true
+    }
+  ]
+}

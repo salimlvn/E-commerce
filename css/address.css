@@ -1,0 +1,14 @@
+#addressForm .form-control.is-invalid{
+  border-color:#ff6b6b;
+}
+#addressForm .form-control.form-dark{
+  background:#101114;
+  border:1px solid rgba(255,255,255,.08);
+  color:#fff;
+}
+#addressForm .form-control.form-dark:focus{
+  background:#0f1013;
+  color:#fff;
+  border-color: rgba(226,27,47,.65);
+  box-shadow:none;
+}

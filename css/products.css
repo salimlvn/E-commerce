@@ -1,0 +1,57 @@
+/* Page-local styles for products page; theme comes from /style.css */
+.page-hero{
+  background: var(--panel);
+  border-radius: 18px;
+  padding: 32px;
+  box-shadow: 0 20px 80px rgba(0,0,0,.5);
+}
+
+/* Filters */
+.filters .form-control,
+.filters .form-select{
+  background:#101114;
+  border:1px solid rgba(255,255,255,.08);
+  color:#fff;
+}
+.filters .form-control:focus,
+.filters .form-select:focus{
+  border-color: rgba(226,27,47,.65);
+  box-shadow:none;
+  color:#fff;
+}
+.product-page .product-visual{
+  background: radial-gradient(800px 400px at 80% -40%, rgba(255,255,255,0.04) 0%, rgba(0,0,0,0) 60%), var(--panel);
+  padding: 16px;
+  box-shadow: 0 20px 80px rgba(0,0,0,.5);
+}
+.size-pill {
+  border:1.5px solid rgba(255,255,255,.24);
+  color:#fff;
+  background:transparent;
+  border-radius:12px;
+  padding:0.7rem 1.28rem;   /* Reduced padding */
+  min-width:90px;           /* Smaller min width */
+  font-size:1rem;           /* Smaller text */
+  font-weight:700;
+  letter-spacing:0.5px;
+  transition: background .15s, border-color .15s, color .15s;
+  outline: none;
+  box-shadow: 0 2px 8px rgba(0,0,0,.07);
+}
+.size-pill.active {
+  border-color:#e21b2f;
+  background:rgba(226,27,47,0.12);
+  color:#fff;
+}
+.size-pill:disabled {
+  opacity:.5;
+  color:#bbb;
+  background:transparent;
+}
+
+#pdSizes {
+  margin-top: 0.7rem;
+}
+h6.mb-2 {
+  margin-bottom: 1.2rem !important;
+}

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact · Jordan</title>
+    <link rel="shortcut icon" href="../images/nike.png" type="image/x-icon" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="../css/style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg pt-3">
+      <div class="container shell">
+        <a
+          class="navbar-brand d-flex align-items-center gap-2"
+          href="../index.html"
+        >
+          <img src="../images/jordanbanner.png" alt="Jordan Logo" />
+        </a>
+        <button
+          class="navbar-toggler border-0 shadow-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#nav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div id="nav" class="collapse navbar-collapse">
+          <ul class="navbar-nav ms-auto gap-lg-2">
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="history.html">History</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="products.html">Products</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="cart.html">Cart</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="contactus.html"
+                >Contact Us</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="container shell mt-2">
+      <div class="contact-hero d-flex align-items-center rounded-4">
+        <div class="row w-100 g-4 align-items-center">
+          <div class="col-12 col-lg-7">
+            <h1 class="mb-2">We’re Here to Help</h1>
+            <p class="mb-0 contact-sub">
+              Questions about releases, sizing, or orders? Reach out any time.
+            </p>
+          </div>
+          <div class="col-12 col-lg-5">
+            <div class="contact-cards row g-3">
+              <div class="col-12">
+                <div class="contact-card">
+                  <div>📧</div>
+                  <div>
+                    <div class="contact-label">Email</div>
+                    <a
+                      class="contact-link"
+                      href="mailto:support@jordanreleases.com"
+                      >nike@jordanreleases.com</a
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="contact-card">
+                  <div>💬</div>
+                  <div>
+                    <div class="contact-label">Live Chat</div>
+                    <span class="text-white-50"
+                      >Reach out to our socials</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="contact-card">
+                  <div>📞</div>
+                  <div>
+                    <div class="contact-label">Phone</div>
+                    <a class="contact-link" href="tel:+18005551234"
+                      >+(63) 998 415 2105</a
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="contact-card">
+                  <div>📍</div>
+                  <div>
+                    <div class="contact-label">Headquarters</div>
+                    <span class="text-white-50"
+                      >3400 Jumpman Ave, Beaverton, OR</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Contact form + hours -->
+    <main class="container shell py-5">
+      <div class="row g-4">
+        <div class="col-12 col-lg-7">
+          <div class="product-card p-3 h-100">
+            <h6 class="card-title mb-3">Send a Message</h6>
+            <form
+              class="row g-3"
+              action="#"
+              method="post"
+              onsubmit="event.preventDefault(); document.getElementById('formOK').classList.remove('d-none');"
+            >
+              <div class="col-12 col-md-6">
+                <label class="form-label text-white-50">First name</label>
+                <input
+                  type="text"
+                  class="form-control form-dark"
+                  placeholder="Michael"
+                  required
+                />
+              </div>
+              <div class="col-12 col-md-6">
+                <label class="form-label text-white-50">Last name</label>
+                <input
+                  type="text"
+                  class="form-control form-dark"
+                  placeholder="Jordan"
+                  required
+                />
+              </div>
+              <div class="col-12">
+                <label class="form-label text-white-50">Email</label>
+                <input
+                  type="email"
+                  class="form-control form-dark"
+                  placeholder="you@example.com"
+                  required
+                />
+              </div>
+              <div class="col-12">
+                <label class="form-label text-white-50">Message</label>
+                <textarea
+                  class="form-control form-dark"
+                  rows="5"
+                  placeholder="How can we help?"
+                  required
+                ></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-accent">
+                  Send Message
+                </button>
+                <span id="formOK" class="ms-3 text-success d-none"
+                  >Message sent ✓</span
+                >
+              </div>
+            </form>
+          </div>
+        </div>
+        <div class="col-12 col-lg-5">
+          <div class="product-card p-3 h-100">
+            <h6 class="card-title mb-3">Store Hours</h6>
+            <ul class="list-unstyled text-white-50 mb-4">
+              <li>Mon–Fri: 9:00 AM – 8:00 PM</li>
+              <li>Sat: 10:00 AM – 6:00 PM</li>
+              <li>Sun: 11:00 AM – 5:00 PM</li>
+              <li class="mt-2">
+                In‑store pickup: 10:00 AM – 7:30 PM (Mon–Sat)
+              </li>
+            </ul>
+            <h6 class="card-title mb-2">Support & Response</h6>
+            <ul class="list-unstyled text-white-50 mb-4">
+              <li>Live chat: 24/7 (avg. response: 2–5 mins)</li>
+              <li>Email: reply within 1 business day</li>
+              <li>Phone: +1 (800) 555‑1234 (Mon–Sat, 9 AM – 6 PM)</li>
+            </ul>
+            <h6 class="card-title mb-2">Orders & Returns</h6>
+            <ul class="list-unstyled text-white-50 mb-4">
+              <li>Same‑day shipping cutoff: 3:00 PM PT (Mon–Fri)</li>
+              <li>Return window: 30 days, unworn with tags</li>
+              <li>Return desk: 11:00 AM – 5:00 PM (Daily)</li>
+            </ul>
+            <h6 class="card-title mb-2">Visit Us</h6>
+            <div class="d-flex flex-column gap-2 mb-4">
+              <div class="contact-mini">
+                <span>📍</span>
+                <span class="text-white-50"
+                  >3400 Jumpman Ave, Beaverton, OR</span
+                >
+              </div>
+              <div class="contact-mini">
+                <span>✉️</span>
+                <a class="contact-link" href="mailto:support@jordanreleases.com"
+                  >nike@jordanreleases.com</a
+                >
+              </div>
+              <div class="contact-mini">
+                <span>📞</span>
+                <a class="contact-link" href="tel:+18005551234"
+                  >+63 998 415 2105</a
+                >
+              </div>
+            </div>
+            <h6 class="card-title mb-2">Social</h6>
+            <div class="d-flex flex-wrap gap-3">
+              <a class="contact-link" href="https://www.instagram.com/nike" target="_blank" aria-label="Instagram"
+                >Instagram</a
+              >
+              <a class="contact-link" href="https://x.com/nikestore?lang=en" target="_blank" aria-label="X">X</a>
+              <a class="contact-link" href="https://www.youtube.com/@nike" target="_blank" aria-label="YouTube">YouTube</a>
+              <a class="contact-link" href="https://www.tiktok.com/@nike" target="_blank" aria-label="TikTok">TikTok</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-5 border-top border-light-subtle">
+      <div class="container shell">
+        <div class="row py-4 gy-3 align-items-center">
+          <div class="col-12 col-md d-flex align-items-center footer-brand">
+            <img
+              src="../images/jordanbanner.png"
+              alt="Jordan logo"
+              class="footer-logo"
+            />
+            <span class="text-white-50"
+              >© 2025 Jordan Releases. All rights reserved.</span
+            >
+          </div>
+          <div class="col-12 col-md-auto">
+            <ul class="nav justify-content-md-end gap-3">
+              <li class="nav-item">
+                <a class="nav-link px-0 text-white-50" href="footer/privacy.html">Privacy</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link px-0 text-white-50" href="footer/terms.html">Terms</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link px-0 text-white-50" href="footer/support.html">Support</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const form = document.querySelector('.product-card form');
+      form?.addEventListener('submit', function(e) {
+        // After successful send, clear all the input fields and textarea
+        setTimeout(function() {
+          form.querySelectorAll('input, textarea').forEach(field => {
+            if (field.type !== 'submit' && field.type !== 'button') field.value = '';
+          });
+        }, 200); // allow message sent status to briefly show after submit
+      });
+    });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nike · Jordan</title>
+    <link rel="shortcut icon" href="images/nike.png" type="image/x-icon" />
+    <!-- Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- App styles -->
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg pt-3">
+      <div class="container shell">
+        <a
+          class="navbar-brand d-flex align-items-center gap-2"
+          href="index.html"
+        >
+          <img src="images/jordanbanner.png" alt="Nike Jordan Logo" />
+        </a>
+        <button
+          class="navbar-toggler border-0 shadow-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#nav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div id="nav" class="collapse navbar-collapse">
+          <ul class="navbar-nav ms-auto gap-lg-2">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="pages/history.html">History</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="pages/products.html">Products</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="pages/cart.html">Cart</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="pages/contactus.html">Contact Us</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="container shell mt-2">
+      <div class="hero d-flex align-items-center">
+        <div class="row w-100 g-4 align-items-center">
+          <!-- Left: copy -->
+          <div class="col-12 col-lg-6">
+            <h1 class="mb-2">Nike Jordans</h1>
+            <p>
+              Timeless design meets elite performance in this season’s drops —
+              OG color blocking, premium leather, and icy outsoles crafted for
+              everyday wear. From heritage silhouettes to modern remasters,
+              these pairs blend court DNA with everyday comfort so you can move,
+              style, and stand out wherever you go.
+            </p>
+            <a href="pages/products.html" class="btn btn-accent mt-2">Products</a>
+          </div>
+          <!-- Right: carousel -->
+          <div class="col-12 col-lg-6">
+            <div
+              id="shoeCarousel"
+              class="carousel slide hero-carousel"
+              data-bs-ride="carousel"
+              data-bs-interval="4000"
+            >
+              <!-- indicators -->
+              <div class="carousel-indicators mb-0">
+                <button
+                  type="button"
+                  data-bs-target="#shoeCarousel"
+                  data-bs-slide-to="0"
+                  class="active"
+                  aria-current="true"
+                  aria-label="Slide 1"
+                ></button>
+                <button
+                  type="button"
+                  data-bs-target="#shoeCarousel"
+                  data-bs-slide-to="1"
+                  aria-label="Slide 2"
+                ></button>
+                <button
+                  type="button"
+                  data-bs-target="#shoeCarousel"
+                  data-bs-slide-to="2"
+                  aria-label="Slide 3"
+                ></button>
+              </div>
+
+              <div class="carousel-inner rounded-4 shadow-lg">
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                  <div class="hero-card">
+                    <img
+                      src="images/carousel/csl1.svg"
+                      class="d-block w-100 hero-card-img"
+                      alt="Air Jordan 1 High OG"
+                    />
+                  </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="carousel-item">
+                  <div class="hero-card">
+                    <img
+                      src="images/carousel/csl2.svg"
+                      class="d-block w-100 hero-card-img"
+                      alt="Air Jordan 13 Retro"
+                    />
+                  </div>
+                </div>
+                <!-- Slide 3 -->
+                <div class="carousel-item">
+                  <div class="hero-card">
+                    <img
+                      src="images/carousel/csl3.svg"
+                      class="d-block w-100 hero-card-img"
+                      alt="Air Jordan 13 Retro Black/White"
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <!-- controls -->
+              <button
+                class="carousel-control-prev"
+                type="button"
+                data-bs-target="#shoeCarousel"
+                data-bs-slide="prev"
+              >
+                <span
+                  class="carousel-control-prev-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+              <button
+                class="carousel-control-next"
+                type="button"
+                data-bs-target="#shoeCarousel"
+                data-bs-slide="next"
+              >
+                <span
+                  class="carousel-control-next-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Next</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- Service features - dark -->
+    <section class="container shell my-4">
+      <div class="feature-bar-dark rounded-3 p-4">
+        <div
+          class="row row-cols-1 row-cols-md-4 g-0 text-center align-items-center"
+        >
+          <div class="col p-4 feature-col">
+            <div class="fs-1 lh-1 mb-2">🚚</div>
+            <h6 class="mb-1 text-white fw-semibold">Free Delivery</h6>
+            <p class="mb-0 text-white-50 small">Free Shipping on all order.</p>
+          </div>
+          <div class="col p-4 feature-col">
+            <div class="fs-1 lh-1 mb-2">🔁</div>
+            <h6 class="mb-1 text-white fw-semibold">Return Policy</h6>
+            <p class="mb-0 text-white-50 small">
+              Hassle‑free returns within 30 days.
+            </p>
+          </div>
+          <div class="col p-4 feature-col">
+            <div class="fs-1 lh-1 mb-2">🎧</div>
+            <h6 class="mb-1 text-white fw-semibold">24/7 Support</h6>
+            <p class="mb-0 text-white-50 small">
+              Reach out to our socials anytime.
+            </p>
+          </div>
+          <div class="col p-4 feature-col">
+            <div class="fs-1 lh-1 mb-2">💳</div>
+            <h6 class="mb-1 text-white fw-semibold">Secure Payment</h6>
+            <p class="mb-0 text-white-50 small">Safe, encrypted pay.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Promo images grid -->
+    <section class="container shell my-4">
+      <div class="d-flex align-items-center justify-content-between mb-2">
+        <h2 class="section-title mb-2.5">Featured</h2>
+      </div>
+
+      <div class="row g-4 align-items-stretch promo-wrap">
+        <!-- Left column: two stacked images -->
+        <div class="col-12 col-lg-6">
+          <div class="row g-4">
+            <div class="col-12">
+              <img class="w-100 rounded-3 promo-a" src="images/homepage/c5.jpg" alt="Leaves sneakers" />
+            </div>
+            <div class="col-12">
+              <img class="w-100 rounded-3 promo-b" src="images/homepage/c4.jpg" alt="Nike close" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Middle column -->
+        <div class="col-12 col-lg-3">
+          <img class="w-100 rounded-3 promo-c" src="images/homepage/c3.jpg" alt="Water sneakers" />
+          <img class="w-100 rounded-3 mt-4 promo-d" src="images/homepage/c2.jpg" alt="Skate stripes" />
+        </div>
+
+        <!-- Right column -->
+        <div class="col-12 col-lg-3">
+          <img class="w-100 rounded-3 promo-poster" src="images/homepage/c1.jpg" alt="Black Friday poster" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Grid -->
+    <main class="container shell py-5">
+      <div class="d-flex align-items-center justify-content-between mb-3">
+        <h2 id="latest-products" class="section-title mb-0">Latest Products</h2>
+        <a href="pages/products.html" id="viewAllBtn" class="btn btn-outline-light btn-sm view-all-btn">View all</a>
+      </div>
+      <div
+        id="products-grid"
+        class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4"
+      ></div>
+    </main>
+    <footer class="mt-5 border-top border-light-subtle">
+      <div class="container shell">
+        <div class="row py-4 gy-3 align-items-center">
+          <div class="col-12 col-md d-flex align-items-center footer-brand">
+            <img
+              src="images/jordanbanner.png"
+              alt="Jordan logo"
+              class="footer-logo"
+            />
+            <span class="text-white-50"
+              >© 2025 Jordan Releases. All rights reserved.</span
+            >
+          </div>
+          <div class="col-12 col-md-auto">
+            <ul class="nav justify-content-md-end gap-3">
+              <li class="nav-item">
+                <a class="nav-link px-0 text-white-50" href="pages/footer/privacy.html">Privacy</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link px-0 text-white-50" href="pages/footer/terms.html">Terms</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link px-0 text-white-50" href="pages/footer/support.html">Support</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/script.js"></script>
+  </body>
+</html>
